@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>The Crown — Archive 1990–2026</title>
+  <meta name="description" content="A fan-made archive of The Crown (Sweden), 1990–2026: the chronicle, behind the band, and the Seoul show guide, in 20 cards." />
+  <meta name="theme-color" content="#0b0b0b" />
+  <meta property="og:title" content="The Crown — Archive 1990–2026" />
+  <meta property="og:description" content="A fan-made archive in 20 cards. 100% DIY, made purely for the band." />
+  <meta property="og:image" content="cards/EN_series1_card01_v4.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip" href="#archive">Skip to the archive</a>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand__name">THE CROWN</span>
+        <span class="brand__sub">Archive</span>
+      </a>
+      <nav class="tabs" id="tabs" aria-label="Chapters"></nav>
+      <div class="topbar__right">
+        <div class="lang" id="lang" role="group" aria-label="Language"></div>
+        <div class="counter" aria-live="polite">
+          <span class="counter__now" id="counterNow">01</span><span class="counter__sep">/</span><span class="counter__total" id="counterTotal">20</span>
+        </div>
+      </div>
+    </div>
+    <div class="eras" id="eras" aria-label="Cards in this chapter"></div>
+    <div class="progress" aria-hidden="true"><div class="progress__fill" id="progressFill"></div></div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero"></section>
+    <div class="archive" id="archive"></div>
+  </main>
+
+  <footer class="footer" id="footer"></footer>
+
+  <!-- Content (English) -->
+  <script src="data/archive.js"></script>
+  <!-- Translations: one file per language. Remove a line to drop that language. -->
+  <script src="data/i18n/en.js"></script>
+  <script src="data/i18n/sv.js"></script>
+  <script src="data/i18n/ja.js"></script>
+  <script src="data/i18n/ko.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
